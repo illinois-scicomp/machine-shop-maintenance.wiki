@@ -1,5 +1,3 @@
-# Admin Notes
-
 ## Machine set-up checklist
 ### Installing Debian
 
