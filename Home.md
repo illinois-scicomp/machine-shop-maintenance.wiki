@@ -1,1 +1,2 @@
-Welcome to the machine-shop-maintenance wiki!
+- [User notes](User-notes)
+- [Admin notes](Admin-notes)
