@@ -1,0 +1,178 @@
+# Machine Inventory
+
+## High Performance Rack-Mount Machines ("Beers")
+
+### porter.cs.illinois.edu
+
+-   P-Tag P10R63336
+-   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
+-   64 GiB of DDR4 RAM
+-   2x Nvidia Titan X
+-   Located in [DCSS](https://datacenter.illinois.edu/) in the
+    Advanced Computation Building, Pod 10, Rack 3, RU 32-35.
+
+-   Port info: DD 30/p4-05 \* swacbdc10/c5 (not sure what these mean)
+-   Management Port info: DD 30/p4-06 \* swacbdc10/c7 (not sure what
+    these mean)
+
+### stout.cs.illinois.edu
+
+-   P-Tag P10R63337
+-   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
+-   64 GiB of DDR4 RAM
+-   AMD Fiji GPU
+-   Located in [DCSS](https://datacenter.illinois.edu/) in the
+    Advanced Computation Building, Pod 10 Rack 3, RU 28-31.
+
+-   Port info: DD 30/p4-07 \* swacbdc10/c9 (not sure what these mean)
+-   Management Port info: DD 30/p4-08 \* swacbdc10/c11 (not sure what these mean)
+
+### dunkel.cs.illinois.edu
+
+-   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
+-   256 GiB of 2133 DDR4 RAM
+-   Located in [DCSS](https://datacenter.illinois.edu/) in the
+    Advanced Computation Building, Pod 10, Rack 2, RU 18-21 (previously 16-19?).
+
+-   Port info: ??? (not sure what these mean)
+-   Management Port info: ??? (not sure what these mean)
+-   MAC Addresses
+
+    ```
+    dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
+    dunkel-mgmt.cs.illinois.edu 34:97:f6:5b:1d:d7
+    ```
+
+### koelsch.cs.illinois.edu (BEING INSTALLED)
+
+-   P-Tag P10R63848
+-   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
+-   256 GiB of 2133 DDR4 RAM
+-   Temporarily located in the numerics lab (4335 Siebel)
+-   1x Nvidia Titan V
+-   MAC Addresses:
+    ```
+    0c:c4:7a:2b:08:40 (koelsch.cs)
+    0c:c4:7a:29:b9:fa (koelsch-mgmt.cs)
+    ```
+
+### bock.cs.illinois.edu (BEING INSTALLED)
+
+-   Dell PowerEdge R720
+-   P-Tag P10R43064
+-   20 cores of Xeon 2680v2
+-   2x Xeon Phi
+-   Dell PERC H710p mini
+-   4x1GB in RAID5(?) -> 3GB visible to OS
+-   MAC Addresses
+    -   Management MAC `5c:f9:dd:fe:70:76`
+    -   Others
+        ```
+        eno1: b8:2a:72:d6:79:60
+        eno2: b8:2a:72:d6:79:62
+        eno3: b8:2a:72:d6:79:64
+        eno4: b8:2a:72:d6:79:66
+        ```
+        (only `eno4` is currently configured for DHCP)
+        - Numbers correspond to numbers on back
+
+### tripel.cs.illinois.edu (BEING INSTALLED)
+-   Dell PowerEdge R720
+-   P-Tag P10R43050
+-   20 cores of Xeon 2680v2
+-   Dell PERC H710p mini
+-   4x1GB in RAID5(?) -> 3GB visible to OS
+-   2xNvidia GK110
+-   :warning: `/etc/resolv.conf` potentially out of whack
+-   MAC Addresses
+    -   Management MAC `5c:f9:dd:fc:fc:8c`
+    -   Others:
+        ```
+        eno1: b8:2a:72:cf:a8:37
+        eno2: b8:2a:72:cf:a8:39
+        eno3: b8:2a:72:cf:a8:3b
+        eno4: b8:2a:72:cf:a8:3d
+        ```
+        (only `eno4` is currently configured for DHCP)
+        - Numbers correspond to numbers on back
+
+### lager.cs.illinois.edu (BEING INSTALLED)
+-   Dell PowerEdge R720
+-   P-Tag P10R43047
+-   15 cores of Xeon 26??v2
+-   Dell PERC H710p mini
+-   [Dell PERC H810 Raid Controller](https://www.dell.com/downloads/global/products/pvaul/en/dell-perc-h810-spec-sheet.pdf)
+    - I'm guessing the storage attaches here
+- 2x 300 GB in RAID1, boils down to 300 GB OS disk
+-   MAC Addresses
+    -   Management MAC `5c:f9:dd:fc:fc:b4`
+    -   Other MAC Addresses
+        ```
+        eno1: b8:2a:72:cf:c5:6d
+        eno2: b8:2a:72:cf:c5:6f
+        eno3: b8:2a:72:cf:c5:71
+        eno4: b8:2a:72:cf:c5:73
+        ```
+        (only `eno4` is currently configured for DHCP)
+        - Numbers correspond to numbers on back
+
+## Other Rack-Mount Equipment
+
+[PowerVault MD1200](https://www.dell.com/de-de/work/shop/povw/powervault-md1200) "Direct Attached Storage"
+- P-Tag P10R43052
+- P-Tag P10R43051
+- probably meant to plug into the PERC H810 on lager
+- 48 TB of disk in each
+
+[Dell N4032F](https://www.dell.com/de-de/work/shop/povw/networking-n4000-series) 10 Gb switch
+- P-Tag P10R43045
+
+[Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
+- P-Tag P10R43044
+
+[Dell KMMLED185](https://www.dell.com/en-uk/shop/dell-185in-led-kmm-dkmmled185-001-international-english-keyboard/apd/a7485906/networking) Keyboard/mouse/screen in rack
+- P-Tag P10R43048
+- There are two power plugs, only one is needed (which one? good luck)
+- The little black USB is keyboard/mouse
+- The blue USBs are pass-through from the front panel
+- The blue dots next to the power light on the screen work as menu buttons
+
+## Legacy/Small Workstations with GPUs ("Birds")
+
+### quail.cs.illinois.edu
+
+-   i5 750 @ 2.67GHz Quad-core Nehalem
+-   16 GiB of RAM
+-   1x Nvidia K40c
+
+### grouse.cs.illinois.edu (restricted access)
+
+-   i5 750 @ 2.67GHz Quad-core Nehalem
+-   8 GiB of RAM
+
+### partridge.cs.illinois.edu (restricted access)
+
+-   i7 4790 @ 3.60GHz Quad-core Haswell
+-   32 GiB of RAM
+
+### appletini.cs.illinois.edu
+
+-   Sandy Bridge Mac Mini
+-   8 GiB of of RAM
+-   Homebrew is installed
+-   Intended as a Mac-based software test platform
+-   This machine doesn\'t use the same type of user account signup as
+    the rest of the shop. (Apple machines are just special in that way.)
+    If you want an account, let Andreas know.
+
+    **Q:** But, but, but: Appletini is neither a bird nor a beer!
+    **A:** Apple machines are just special in that
+    way.
+
+## Retired Machines
+
+#### pheasant.cs.illinois.edu
+
+-   Core 2 Quad (Q9400 @ 2.66GHz)
+-   4 GiB of RAM
+-   2x Nvidia 2075

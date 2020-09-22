@@ -1,2 +1,3 @@
+- [Machine Inventory](Machine-Inventory)
 - [User notes](User-notes)
 - [Admin notes](Admin-notes)

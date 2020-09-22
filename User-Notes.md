@@ -1,3 +1,4 @@
+# Notes for Users
 ## What is this?
 
 In all likelihood, you\'re looking at this page because you have just
@@ -15,14 +16,15 @@ Illinois.
 ssh MYNETID@MACHINE
 ```
 
-should do the trick.
+should do the trick when on a wired network on campus.
 
--   If you don't have a UIUC NetID, you were told your user name at
-    some point.
--   See below for choices on `MACHINE`.
+- If you don't have a UIUC NetID, you were told your user name at some point.
+- See the [machine inventory](Machine-Inventory.md) for machines you can choose from.
 
-As of June 2017, off-campus access is restricted to
-`porter.cs.illinois.edu`. Once SSH\'d into porter, you can
+### Getting in from Off-Campus
+
+Off-campus access is restricted to
+`porter.cs.illinois.edu`. Once SSH'd into porter, you can
 ssh into the other machines from there. (Make sure to use [agent
 forwarding](http://unixwiz.net/techtips/ssh-agent-forwarding.html).)
 
@@ -58,10 +60,9 @@ Once that's done, you can use `ssh-add` to add a key to your agent, and
 
 ### Adding (inbound, authorized) SSH keys
 
-You won\'t be prevented from editing
+You won't be prevented from editing
 `$HOME/.ssh/authorized_keys`, but your changes will be
 overwritten periodically. Instead, ask Luke or Andreas to add your key.
-
 
 ## Using the Machines
 
@@ -147,116 +148,6 @@ We use a [mailing
 list](http://lists.tiker.net/listinfo/scicomp-machines/) for
 updates about the cluster. If you have an account, you should
 automatically be subscribed. There\'s an archive there, too.
-
-## Machine Inventory
-
-### High Performance Rack-Mount Machines
-
-#### stout.cs.illinois.edu
-
--   [2x Haswell-E 8-core
-    Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
-
-
--   64 GiB of DDR4 RAM
--   AMD Fiji GPU
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10 Rack 3, RU 28-31.
-
--   Port info: DD 30/p4-07 \* swacbdc10/c9 (not sure what these mean)
-
--   Management Port info: DD 30/p4-08 \* swacbdc10/c11 (not sure what
-    these mean)
-
-#### porter.cs.illinois.edu
-
--   [2x Haswell-E 8-core
-    Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
-
-
--   64 GiB of DDR4 RAM
--   2x Nvidia Titan X
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10, Rack 3, RU 32-35.
-
--   Port info: DD 30/p4-05 \* swacbdc10/c5 (not sure what these mean)
-
--   Management Port info: DD 30/p4-06 \* swacbdc10/c7 (not sure what
-    these mean)
-
-#### dunkel.cs.illinois.edu
-
--   [2x Broadwell-EP 12-core
-    Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
-
-
--   256 GiB of 2133 DDR4 RAM
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10, Rack 2, RU 18-21 (previously
-    16-19?).
-
--   Port info: ??? (not sure what these mean)
--   Management Port info: ??? (not sure what these mean)
-
-#### koelsch.d.tiker.net (to become koelsch.cs.illinois.edu)
-
--   [2x Haswell-E 10-core
-    Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
-
-
--   256 GiB of 2133 DDR4 RAM
--   Temporarily located in the numerics lab (4335 Siebel)
--   1x Nvidia Titan V
-
-### Legacy/Small Workstations with GPUs
-
-
-
-#### pheasant.cs.illinois.edu
-
-
-
--   Core 2 Quad (Q9400 @ 2.66GHz)
--   4 GiB of RAM
--   2x Nvidia 2075
-
-### quail.cs.illinois.edu
-
-
-
--   i5 750 @ 2.67GHz Quad-core Nehalem
--   16 GiB of RAM
--   1x Nvidia K40c
-
-### grouse.cs.illinois.edu (restricted access)
-
-
-
--   i5 750 @ 2.67GHz Quad-core Nehalem
--   8 GiB of RAM
-
-### partridge.cs.illinois.edu (restricted access)
-
-
-
--   i7 4790 @ 3.60GHz Quad-core Haswell
--   32 GiB of RAM
-
-### appletini.cs.illinois.edu
-
-
-
--   Sandy Bridge Mac Mini
--   8 GiB of of RAM
--   Homebrew is installed
--   Intended as a Mac-based software test platform
--   This machine doesn\'t use the same type of user account signup as
-    the rest of the shop. (Apple machines are just special in that way.)
-    If you want an account, let Andreas know.
-
-    **Q:** But, but, but: Appletini is neither a bird nor a beer!
-    **A:** Apple machines are just special in that
-    way.
 
 ## Using AMD GPUs
 
