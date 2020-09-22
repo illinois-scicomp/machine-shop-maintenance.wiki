@@ -19,7 +19,7 @@ ssh MYNETID@MACHINE
 should do the trick when on a wired network on campus.
 
 - If you don't have a UIUC NetID, you were told your user name at some point.
-- See the [machine inventory](Machine-Inventory.md) for machines you can choose from.
+- See the [machine inventory](Machine-Inventory) for machines you can choose from.
 
 ### Getting in from Off-Campus
 

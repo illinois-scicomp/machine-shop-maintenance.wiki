@@ -5,39 +5,44 @@
 ### porter.cs.illinois.edu
 
 -   P-Tag P10R63336
+-   Location: ACB, Pod 10, Rack 3, RU 32-35.
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10, Rack 3, RU 32-35.
-
--   Port info: DD 30/p4-05 \* swacbdc10/c5 (not sure what these mean)
--   Management Port info: DD 30/p4-06 \* swacbdc10/c7 (not sure what
-    these mean)
+-   Port info: DD 30/p4-05 * swacbdc10/c5
+-   Management port info: DD 30/p4-06 * swacbdc10/c7
+-   MAC Addresses
+    ```
+    enp4s0f0: 0c:c4:7a:6b:69:c2 (192.17.58.215/25)
+    enp4s0f1: 0c:c4:7a:6b:69:c3 (unused)
+    Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101)
+    ```
 
 ### stout.cs.illinois.edu
 
--   P-Tag P10R63337
+-   P-Tag: P10R63337
+-   Location: ACB, Pod 10 Rack 3, RU 28-31.
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10 Rack 3, RU 28-31.
-
--   Port info: DD 30/p4-07 \* swacbdc10/c9 (not sure what these mean)
--   Management Port info: DD 30/p4-08 \* swacbdc10/c11 (not sure what these mean)
+-   Port info: DD 30/p4-07 * swacbdc10/c9
+-   Management Port info: DD 30/p4-08 * swacbdc10/c11
+-   MAC Addresses
+    ```
+    enp4s0f0: 0c:c4:7a:6b:69:ce (192.17.58.216/25)
+    enp4s0f1: 0c:c4:7a:6b:69:cf (unused)
+    Management MAC: 0c:c4:7a:6e:02:f7 (172.22.165.102)
+    ```
 
 ### dunkel.cs.illinois.edu
 
+-   P-Tag P????????
+-   Location: ACB, Pod 10, Rack 2, RU 18-21 (previously 16-19?).
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
--   Located in [DCSS](https://datacenter.illinois.edu/) in the
-    Advanced Computation Building, Pod 10, Rack 2, RU 18-21 (previously 16-19?).
-
--   Port info: ??? (not sure what these mean)
--   Management Port info: ??? (not sure what these mean)
+-   Port info: ???
+-   Management Port info: ???
 -   MAC Addresses
-
     ```
     dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
     dunkel-mgmt.cs.illinois.edu 34:97:f6:5b:1d:d7
