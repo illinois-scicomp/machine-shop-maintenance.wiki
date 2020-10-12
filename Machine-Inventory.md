@@ -40,6 +40,7 @@
 -   Location: ACB, Pod 10, Rack 2, RU 18-21 (previously 16-19?).
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
+-   1x Nvidia Titan V
 -   Port info: ???
 -   Management Port info: ???
 -   MAC Addresses
@@ -53,8 +54,6 @@
 -   P-Tag P10R63848
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
--   Temporarily located in the numerics lab (4335 Siebel)
--   1x Nvidia Titan V
 -   MAC Addresses:
     ```
     0c:c4:7a:2b:08:40 (koelsch.cs)
