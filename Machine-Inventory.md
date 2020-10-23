@@ -5,7 +5,7 @@
 ### porter.cs.illinois.edu
 
 -   P-Tag P10R63336
--   Location: ACB, Pod 10, Rack 3, RU 32-35.
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
@@ -21,7 +21,7 @@
 ### stout.cs.illinois.edu
 
 -   P-Tag: P10R63337
--   Location: ACB, Pod 10 Rack 3, RU 28-31.
+-   Location: ACB, Pod 21 Rack 3, RU ??-??
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
@@ -37,7 +37,7 @@
 ### dunkel.cs.illinois.edu
 
 -   P-Tag P10R63450
--   Location: ACB, Pod 10, Rack 2, RU 18-21 (previously 16-19?).
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
@@ -52,6 +52,7 @@
 ### koelsch.cs.illinois.edu (BEING INSTALLED)
 
 -   P-Tag P10R63848
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   MAC Addresses:
@@ -62,8 +63,9 @@
 
 ### bock.cs.illinois.edu (BEING INSTALLED)
 
--   Dell PowerEdge R720
 -   P-Tag P10R43064
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   2x Xeon Phi
 -   Dell PERC H710p mini
@@ -81,8 +83,10 @@
         - Numbers correspond to numbers on back
 
 ### tripel.cs.illinois.edu (BEING INSTALLED)
--   Dell PowerEdge R720
+
 -   P-Tag P10R43050
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   Dell PERC H710p mini
 -   4x1GB in RAID5(?) -> 3GB visible to OS
@@ -101,8 +105,10 @@
         - Numbers correspond to numbers on back
 
 ### lager.cs.illinois.edu (BEING INSTALLED)
--   Dell PowerEdge R720
+
 -   P-Tag P10R43047
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   Dell PowerEdge R720
 -   15 cores of Xeon 26??v2
 -   Dell PERC H710p mini
 -   [Dell PERC H810 Raid Controller](https://www.dell.com/downloads/global/products/pvaul/en/dell-perc-h810-spec-sheet.pdf)
@@ -123,24 +129,28 @@
 ## Other Rack-Mount Equipment
 
 [PowerVault MD1200](https://www.dell.com/de-de/work/shop/povw/powervault-md1200) "Direct Attached Storage"
-- P-Tag P10R43052
-- P-Tag P10R43051
-- probably meant to plug into the PERC H810 on lager
-- 48 TB of disk in each
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   P-Tag P10R43052
+-   P-Tag P10R43051
+-   probably meant to plug into the PERC H810 on lager
+-   48 TB of disk in each
 
 [Dell N4032F](https://www.dell.com/de-de/work/shop/povw/networking-n4000-series) 10 Gb switch
-- P-Tag P10R43045
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   P-Tag P10R43045
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
-- P-Tag P10R43044
-- Actually a [Vertiv/Avocent MPU4032DAC](https://www.vertiv.com/en-us/products-catalog/monitoring-control-and-management/ip-kvm/avocent-mpu4032dac-digital-kvm-switch/)
+-   Location: ACB, Pod 21, Rack 3, RU ??-??
+-   P-Tag P10R43044
+-   Actually a [Vertiv/Avocent MPU4032DAC](https://www.vertiv.com/en-us/products-catalog/monitoring-control-and-management/ip-kvm/avocent-mpu4032dac-digital-kvm-switch/)
 
 [Dell KMMLED185](https://www.dell.com/en-uk/shop/dell-185in-led-kmm-dkmmled185-001-international-english-keyboard/apd/a7485906/networking) Keyboard/mouse/screen in rack
-- P-Tag P10R43048
-- There are two power plugs, only one is needed (which one? good luck)
-- The little black USB is keyboard/mouse
-- The blue USBs are pass-through from the front panel
-- The blue dots next to the power light on the screen work as menu buttons
+-   P-Tag P10R43048
+-   (not yet racked)
+-   There are two power plugs, only one is needed (which one? good luck)
+-   The little black USB is keyboard/mouse
+-   The blue USBs are pass-through from the front panel
+-   The blue dots next to the power light on the screen work as menu buttons
 
 ## Legacy/Small Workstations with GPUs ("Birds")
 
