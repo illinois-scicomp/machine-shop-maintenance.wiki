@@ -145,7 +145,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 
 ## Other Rack-Mount Equipment
 
-[PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage"
+2x [PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage"
 -   Location: ACB, Pod 21, Rack 3, RU 9-10, 11-12
 -   P-Tag P10R43052
 -   P-Tag P10R43051
