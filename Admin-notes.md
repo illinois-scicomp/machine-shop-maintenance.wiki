@@ -63,7 +63,6 @@ systemctl disable networking.service
 # enable the new stuff
 systemctl enable systemd-networkd.service
 systemctl enable systemd-resolved.service
-systemctl enable systemd-networkd-wait-online.service
 ```
 
 Next, configure the network. Typically, all you'll need is a file
