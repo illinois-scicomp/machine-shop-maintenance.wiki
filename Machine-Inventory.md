@@ -16,9 +16,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 
 ## High Performance Rack-Mount Machines ("Beers")
 
-
-
-
 ### porter.cs.illinois.edu
 
 -   P-Tag P10R63336
@@ -156,11 +153,11 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 -   48 TB of disk in each
 
 [Dell N4032F](https://www.dell.com/de-de/work/shop/povw/networking-n4000-series) 10 Gb switch
--   Location: ACB, Pod 21, Rack 3, RU 41
+-   Location: ACB, Pod 21, Rack 3, RU 33
 -   P-Tag P10R43045
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
--   Location: ACB, Pod 21, Rack 3, RU 33
+-   Location: ACB, Pod 21, Rack 3, RU 41
 -   P-Tag P10R43044
 -   LAN1: 00:e0:86:21:81:25 (connected)
 -   LAN2: 00:e0:86:21:81:26
