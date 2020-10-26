@@ -149,8 +149,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 -   Location: ACB, Pod 21, Rack 3, RU 9-10, 11-12
 -   P-Tag P10R43052
 -   P-Tag P10R43051
--   probably meant to plug into the PERC H810 on lager
--   48 TB of disk in each
+-   Connected to the PERC H810 on lager
+-   48 TB of disk in each (seems to enumerate as ~36 TB each host-side)
 
 [Dell N4032F](https://www.dell.com/de-de/work/shop/povw/networking-n4000-series) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
@@ -169,7 +169,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 -   There are two power plugs, only one is needed (which one? good luck)
 -   The little black USB is keyboard/mouse
 -   The blue USBs are pass-through from the front panel
--   The blue dots next to the power light on the screen work as menu buttons
+-   You can press the power symbol to turn on (shows blue) the display; it is
+    *very* eager to put itself back to sleep (shows yellow).
+-   The blue dots next to the power symbol on the screen work as menu buttons.
 
 ## Legacy/Small Workstations with GPUs ("Birds")
 
