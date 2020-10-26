@@ -64,6 +64,7 @@
 ### lager.cs.illinois.edu (BEING INSTALLED)
 
 -   P-Tag P10R43047
+-   For now: XPACC-SERV-1 in avocent
 -   Location: ACB, Pod 21, Rack 3, RU 3-4
 -   Dell PowerEdge R720
 -   15 cores of Xeon 26??v2
@@ -87,6 +88,7 @@
 
 -   P-Tag P10R43064
 -   Location: ACB, Pod 21, Rack 3, RU 5-6
+-   For now: XPACC-SERV-2 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   2x Xeon Phi
@@ -108,6 +110,7 @@
 
 -   P-Tag P10R43050
 -   Location: ACB, Pod 21, Rack 3, RU 7-8
+-   For now: XPACC-SERV-3 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   Dell PERC H710p mini
