@@ -81,7 +81,7 @@
         eno3: b8:2a:72:cf:c5:71
         eno4: b8:2a:72:cf:c5:73
         ```
-        (only `eno4` is currently configured for DHCP)
+        (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
 
 ### bock.cs.illinois.edu (BEING INSTALLED)
@@ -103,7 +103,7 @@
         eno3: b8:2a:72:d6:79:64
         eno4: b8:2a:72:d6:79:66
         ```
-        (only `eno4` is currently configured for DHCP)
+        (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
 
 ### tripel.cs.illinois.edu (BEING INSTALLED)
@@ -126,12 +126,12 @@
         eno3: b8:2a:72:cf:a8:3b
         eno4: b8:2a:72:cf:a8:3d
         ```
-        (only `eno4` is currently configured for DHCP)
+        (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
 
 ## Other Rack-Mount Equipment
 
-[PowerVault MD1200](https://www.dell.com/de-de/work/shop/povw/powervault-md1200) "Direct Attached Storage"
+[PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage"
 -   Location: ACB, Pod 21, Rack 3, RU 9-10, 11-12
 -   P-Tag P10R43052
 -   P-Tag P10R43051
