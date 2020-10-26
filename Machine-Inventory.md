@@ -2,7 +2,7 @@
 
 **Protip if you go visit the ACB data center:** Spots 3 and 4 in
 [parking lot B21](https://parking.web.illinois.edu/maps/campus-parking-map) are,
-apparently, for use by data center visitors.
+apparently, for use by data center visitors, free of charge.
 
 ## High Performance Rack-Mount Machines ("Beers")
 
