@@ -52,7 +52,7 @@
 ### koelsch.cs.illinois.edu (BEING INSTALLED)
 
 -   P-Tag P10R63848
--   Location: ACB, Pod 21, Rack 3, RU 13-16 (likely, unconfirmed)
+-   Location: ACB, Pod 21, Rack 3, RU 13-16
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   MAC Addresses:
