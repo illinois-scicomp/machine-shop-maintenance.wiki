@@ -1,10 +1,23 @@
 # Machine Inventory
 
+## ACB (Advanced Computation Building)
+
 **Protip if you go visit the ACB data center:** Spots 3 and 4 in
 [parking lot B21](https://parking.web.illinois.edu/maps/campus-parking-map) are,
 apparently, for use by data center visitors, free of charge.
 
+All our equipment is in ACB Pod 21 Rack 3.
+
+Here are some terrible cell phone pictures, current as of Oct 26, 2020.
+
+![Front of ACB Pod 21 Rack 3](acb-rack-front.jpg)
+
+![Back of ACB Pod 21 Rack 3](acb-rack-back.jpg)
+
 ## High Performance Rack-Mount Machines ("Beers")
+
+
+
 
 ### porter.cs.illinois.edu
 
