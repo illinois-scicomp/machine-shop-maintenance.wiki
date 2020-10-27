@@ -130,7 +130,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 -   Dell PERC H710p mini
 -   4x1GB in RAID5(?) -> 3GB visible to OS
 -   2xNvidia GK110
--   :warning: `/etc/resolv.conf` potentially out of whack
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fc:fc:8c`
     -   Others:
