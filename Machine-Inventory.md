@@ -6,13 +6,13 @@
 [parking lot B21](https://parking.web.illinois.edu/maps/campus-parking-map) are,
 apparently, for use by data center visitors, free of charge.
 
-All our equipment is in ACB Pod 21 Rack 3.
+All our equipment is in ACB Pod 21 Rack 3 and connected to the `0017-enserv1-net`
+network.
 
 Here are some terrible cell phone pictures, current as of Oct 26, 2020.
 
-![Front of ACB Pod 21 Rack 3](acb-rack-front.jpg)
-
-![Back of ACB Pod 21 Rack 3](acb-rack-back.jpg)
+[<img alt="Front of ACB Pod 21 Rack 3" width="200">acb-rack-front.jpg</img>](acb-rack-front.jpg)
+[<img alt="Back of ACB Pod 21 Rack 3" width="200">acb-rack-back.jpg</img>](acb-rack-back.jpg)
 
 ## High Performance Rack-Mount Machines ("Beers")
 
