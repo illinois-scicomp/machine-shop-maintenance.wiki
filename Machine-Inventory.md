@@ -158,8 +158,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
 -   Location: ACB, Pod 21, Rack 3, RU 41
 -   P-Tag P10R43044
--   LAN1: 00:e0:86:21:81:25 (connected)
--   LAN2: 00:e0:86:21:81:26
+-   LAN1: `00:e0:86:21:81:25` (`hops-1.cs.illinois.edu`) (connected)
+-   LAN2: `00:e0:86:21:81:26` (`hops-2.cs.illinois.edu`)
 -   Actually a [Vertiv/Avocent MPU4032DAC](https://www.vertiv.com/en-us/products-catalog/monitoring-control-and-management/ip-kvm/avocent-mpu4032dac-digital-kvm-switch/)
 
 [Dell KMMLED185](https://www.dell.com/en-uk/shop/dell-185in-led-kmm-dkmmled185-001-international-english-keyboard/apd/a7485906/networking) Keyboard/mouse/screen in rack
