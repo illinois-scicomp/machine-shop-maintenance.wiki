@@ -9,7 +9,7 @@ apparently, for use by data center visitors, free of charge.
 All our equipment is in ACB Pod 21 Rack 3 and connected to the `0017-enserv1-net`
 network.
 
-Here are some terrible cell phone pictures, current as of Oct 26, 2020.
+Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click for larger view).
 
 [<img alt="Front of ACB Pod 21 Rack 3" width="200" src="acb-rack-front.jpg">](acb-rack-front.jpg)
 [<img alt="Back of ACB Pod 21 Rack 3" width="200" src="acb-rack-back.jpg">](acb-rack-back.jpg)
