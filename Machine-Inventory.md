@@ -8,7 +8,7 @@ apparently, for use by data center visitors, free of charge.
 
 - All our equipment is in ACB Pod 21 Rack 3.
 - Public interfaces are connected to the `0017-engserv1-net 192.17.58.128/25` network.
-- Management interfaces seem to exist on the `0017-engilom-net 172.22.226.0/23` network. (except for `porter-mgmt` and `stout-mgmt`, for now)
+- Management interfaces are on the `0017-engilom-net 172.22.226.0/23` network. (except for `porter-mgmt` and `stout-mgmt`, for now)
 - The machines are, apparently, plugged into the switches `sw-acb-dc-32` and `sw-acb-dc-33`.
 
 Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click for larger view).
