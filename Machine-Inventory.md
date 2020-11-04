@@ -153,8 +153,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Connected to the PERC H810 on lager
 -   48 TB of disk in each (seems to enumerate as ~36 TB each host-side)
 
-[Dell N4032F](https://www.dell.com/de-de/work/shop/povw/networking-n4000-series) 10 Gb switch
+[Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
+-   MAC Address: **Unknown**
 -   P-Tag P10R43045
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
