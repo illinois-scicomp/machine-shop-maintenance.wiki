@@ -83,7 +83,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     0c:c4:7a:29:b9:fa (koelsch-mgmt.cs)
     ```
 
-### lager.cs.illinois.edu (BEING INSTALLED)
+### lager.cs.illinois.edu
 
 -   P-Tag P10R43047
 -   For now: XPACC-SERV-1 in avocent
@@ -110,7 +110,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
 
-### bock.cs.illinois.edu (BEING INSTALLED)
+### bock.cs.illinois.edu
 
 -   P-Tag P10R43064
 -   Location: ACB, Pod 21, Rack 3, RU 5-6
@@ -119,7 +119,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   20 cores of Xeon 2680v2
 -   2x Xeon Phi
 -   Dell PERC H710p mini
--   4x1GB in RAID5(?) -> 3GB visible to OS
+-   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Switch ports:
     -   Main: plugged into Dell N4032F
     -   Previously used: `acbdc33/C5` (allocated, unused)
@@ -136,7 +136,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
 
-### tripel.cs.illinois.edu (BEING INSTALLED)
+### tripel.cs.illinois.edu
 
 -   P-Tag P10R43050
 -   Location: ACB, Pod 21, Rack 3, RU 7-8
@@ -144,7 +144,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   Dell PERC H710p mini
--   4x1GB in RAID5(?) -> 3GB visible to OS
+-   4x1TB in RAID5(?) -> 3TB visible to OS
 -   2xNvidia GK110
 -   Switch ports:
     -   Main: plugged into Dell N4032F
