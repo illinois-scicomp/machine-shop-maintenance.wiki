@@ -25,8 +25,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
--   Port info: DD 30/p4-05 * swacbdc10/c5
--   Management port info: DD 30/p4-06 * swacbdc10/c7
+-   ~~Port info: DD 30/p4-05 * swacbdc10/c5~~ (former location)
+-   ~~Management port info: DD 30/p4-06 * swacbdc10/c7~~ (former location)
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:c2 (192.17.58.215/25)
@@ -41,8 +41,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
--   Port info: DD 30/p4-07 * swacbdc10/c9
--   Management Port info: DD 30/p4-08 * swacbdc10/c11
+-   ~~Port info: DD 30/p4-07 * swacbdc10/c9~~ (former location)
+-   ~~Management Port info: DD 30/p4-08 * swacbdc10/c11~~ (former location)
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:ce (192.17.58.216/25)
