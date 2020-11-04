@@ -7,8 +7,8 @@
 apparently, for use by data center visitors, free of charge.
 
 - All our equipment is in ACB Pod 21 Rack 3.
-- Public interfaces are connected to the `0017-engserv1-net 192.17.58.128/25` network.
-- Management interfaces are on the `0017-engilom-net 172.22.226.0/23` network. (except for `porter-mgmt` and `stout-mgmt`, for now)
+- Public interfaces are connected to the `0017-engserv1-net` (`192.17.58.128/25`) network.
+- Management interfaces are on the `0017-engilom-net` (`172.22.226.0/23`) network.
 - The machines are, apparently, plugged into the switches `sw-acb-dc-32` and `sw-acb-dc-33`.
 
 Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click for larger view).
@@ -26,8 +26,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
 -   Switch ports:
-    -   Main: `acbdc32/E3`
-    -   Management: `acbdc32/E4`
+    -   Main: `acbdc32/E4`
+    -   Management: `acbdc32/E3`
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:c2 (192.17.58.215/25)
@@ -43,8 +43,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
 -   Switch ports:
-    -   Main: `acbdc32/E5`
-    -   Management: `acbdc32/E6`
+    -   Main: `acbdc32/E6`
+    -   Management: `acbdc32/E5`
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:ce (192.17.58.216/25)
@@ -60,23 +60,23 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
 -   Switch ports:
-    -   Main: `acbdc32/E7`
-    -   Management: `acbdc32/E8`
+    -   Main: `acbdc32/E8` (unconfirmed)
+    -   Management: `acbdc32/E7` (unconfirmed)
 -   MAC Addresses
     ```
     dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
     dunkel-mgmt.cs.illinois.edu 34:97:f6:5b:1d:d7
     ```
 
-### koelsch.cs.illinois.edu (BEING INSTALLED)
+### koelsch.cs.illinois.edu
 
 -   P-Tag P10R63848
 -   Location: ACB, Pod 21, Rack 3, RU 13-16
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   Switch ports:
-    -   Main: `acbdc32/E9`
-    -   Management: `acbdc??/E10` (likely `acbdc32/E10`)
+    -   Main: `acbdc32/E10`
+    -   Management: `acbdc32/E9`
 -   MAC Addresses:
     ```
     0c:c4:7a:2b:08:40 (koelsch.cs)
@@ -95,8 +95,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     - I'm guessing the storage attaches here
 -   2x 300 GB in RAID1, boils down to 300 GB OS disk
 -   Switch ports:
-    -   Main: `acbdc33/C6` (allocated, unused: main interface plugged into Dell N4032F)
-    -   Management Port: `acbdc33/C7`
+    -   Main: plugged into Dell N4032F
+    -   Previously used: `acbdc33/C7` (allocated, unused)
+    -   Management Port: `acbdc33/C6`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fc:fc:b4`
     -   Other MAC Addresses
@@ -120,8 +121,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PERC H710p mini
 -   4x1GB in RAID5(?) -> 3GB visible to OS
 -   Switch ports:
-    -   Main: `acbdc33/C4` (allocated, unused: main interface plugged into Dell N4032F)
-    -   Management: `acbdc33/C5`
+    -   Main: plugged into Dell N4032F
+    -   Previously used: `acbdc33/C5` (allocated, unused)
+    -   Management: `acbdc33/C4`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fe:70:76`
     -   Others
@@ -145,8 +147,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   4x1GB in RAID5(?) -> 3GB visible to OS
 -   2xNvidia GK110
 -   Switch ports:
-    -   Main: `acbdc32/C8` (allocated, unused: main interface plugged into Dell N4032F)
-    -   Management: `acbdc33/C3`
+    -   Main: plugged into Dell N4032F
+    -   Previously used: `acbdc33/C3` (allocated, unused)
+    -   Management: `acbdc32/C8`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fc:fc:8c`
     -   Others:
@@ -170,7 +173,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
--   MAC Address: **Unknown**
+-   MAC Addresses: (likely)
+    - `f8:b1:56:42:49:9a`
+    - `f8:b1:56:42:49:9b`
 -   Upstream switch port: `acbdc33/C8`
 -   P-Tag P10R43045
 
