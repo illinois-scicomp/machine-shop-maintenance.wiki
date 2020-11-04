@@ -25,8 +25,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
--   ~~Port info: DD 30/p4-05 * swacbdc10/c5~~ (former location)
--   ~~Management port info: DD 30/p4-06 * swacbdc10/c7~~ (former location)
+-   Switch ports:
+    -   Main: `acbdc32/E3`
+    -   Management: `acbdc32/E4`
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:c2 (192.17.58.215/25)
@@ -41,8 +42,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
--   ~~Port info: DD 30/p4-07 * swacbdc10/c9~~ (former location)
--   ~~Management Port info: DD 30/p4-08 * swacbdc10/c11~~ (former location)
+-   Switch ports:
+    -   Main: `acbdc32/E5`
+    -   Management: `acbdc32/E6`
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:ce (192.17.58.216/25)
@@ -57,8 +59,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
--   Port info: ???
--   Management Port info: ???
+-   Switch ports:
+    -   Main: `acbdc32/E7`
+    -   Management: `acbdc32/E8`
 -   MAC Addresses
     ```
     dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
@@ -71,6 +74,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Location: ACB, Pod 21, Rack 3, RU 13-16
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
+-   Switch ports:
+    -   Main: `acbdc32/E9`
+    -   Management: `acbdc??/E10` (likely `acbdc32/E10`)
 -   MAC Addresses:
     ```
     0c:c4:7a:2b:08:40 (koelsch.cs)
@@ -87,7 +93,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PERC H710p mini
 -   [Dell PERC H810 Raid Controller](https://www.dell.com/downloads/global/products/pvaul/en/dell-perc-h810-spec-sheet.pdf)
     - I'm guessing the storage attaches here
-- 2x 300 GB in RAID1, boils down to 300 GB OS disk
+-   2x 300 GB in RAID1, boils down to 300 GB OS disk
+-   Switch ports:
+    -   Main: `acbdc33/C6` (allocated, unused: main interface plugged into Dell N4032F)
+    -   Management Port: `acbdc33/C7`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fc:fc:b4`
     -   Other MAC Addresses
@@ -110,6 +119,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   2x Xeon Phi
 -   Dell PERC H710p mini
 -   4x1GB in RAID5(?) -> 3GB visible to OS
+-   Switch ports:
+    -   Main: `acbdc33/C4` (allocated, unused: main interface plugged into Dell N4032F)
+    -   Management: `acbdc33/C5`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fe:70:76`
     -   Others
@@ -132,6 +144,9 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PERC H710p mini
 -   4x1GB in RAID5(?) -> 3GB visible to OS
 -   2xNvidia GK110
+-   Switch ports:
+    -   Main: `acbdc32/C8` (allocated, unused: main interface plugged into Dell N4032F)
+    -   Management: `acbdc33/C3`
 -   MAC Addresses
     -   Management MAC `5c:f9:dd:fc:fc:8c`
     -   Others:
@@ -156,13 +171,16 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
 -   MAC Address: **Unknown**
+-   Upstream switch port: `acbdc33/C8`
 -   P-Tag P10R43045
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
 -   Location: ACB, Pod 21, Rack 3, RU 41
 -   P-Tag P10R43044
 -   LAN1: `00:e0:86:21:81:25` (`hops-1.cs.illinois.edu`) (connected)
+    - Switch Port: `acbdc32/E11`
 -   LAN2: `00:e0:86:21:81:26` (`hops-2.cs.illinois.edu`)
+    - Switch Port: `acbdc32/E12`
 -   Actually a [Vertiv/Avocent MPU4032DAC](https://www.vertiv.com/en-us/products-catalog/monitoring-control-and-management/ip-kvm/avocent-mpu4032dac-digital-kvm-switch/)
 
 [Dell KMMLED185](https://www.dell.com/en-uk/shop/dell-185in-led-kmm-dkmmled185-001-international-english-keyboard/apd/a7485906/networking) Keyboard/mouse/screen in rack
