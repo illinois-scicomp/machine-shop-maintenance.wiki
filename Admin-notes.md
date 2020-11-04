@@ -151,9 +151,9 @@ User management
 ### Other stuff
 
 *   GPUs
-    * TODO: update these instructions
-    * Drivers
-    * Access for `gpu` group
+    * Use aptitude to install `nvidia-cuda-toolkit` and `nvidia-opencl-icd`.
+    * Profiling might only work after a reboot
+    * Access for `gpu` group (currently wide-open)
 *   Firewall holes
     * TODO: update these instructions
 *   Andreas: CI runner
