@@ -101,7 +101,6 @@ Note, you may need to link `/etc/resolv.conf` with `ln -s /run/systemd/resolve/r
 
 ### Initial Setup
 
- * move /home out of the way (`mv /home /homeorig`) then use `btrfs subvolume create /home`
  * Configure SSH in `/etc/ssh/sshd_config`: 
   * Leave `PermitRootLogin prohibit-password` in 
   * Set `PasswordAuthentication no`
@@ -114,43 +113,29 @@ Note, you may need to link `/etc/resolv.conf` with `ln -s /run/systemd/resolve/r
  * (optional) Grab package list from other machine using `aptitude search '~i !~M' -F '%p'`
 
 ### User Management
-#
+
 User management
-1.  Change `/etc/nsswitch.conf` to read
+1.  Add `extrausers` to the following lines in `/etc/nsswitch.conf`:
     ```
-    passwd:         compat extrausers
-    group:          compat extrausers
-    shadow:         compat extrausers
+    passwd:         ... extrausers
+    group:          ... extrausers
+    shadow:         ... extrausers
     ```
-1.  Clone [extrausers-maint](https://github.com/inducer/extrausers-maint) into `/opt`.
-1.  Uninstall and purge `anacron`, install `cronie`, add `MAILFROM=andreask@illinois.edu` to crontab
-1.  on cron fail, MAILFROM will be set to root@cs.illinois.edu. UIUC doesn't like that. This should be changed to lukeo@ or andreask@.
-1.  Change the alias in `/etc/aliases` to `root: andreas@tiker.net, lukeo@illinois.edu`
 1.  Update the default editor to vim: `update-alternatives --config editor`
 1.  Use `visudo` to add `extrasudo` group access to sudo.
     ```
     %extrasudo	ALL=(ALL:ALL) ALL
     ```
 
-### Other stuff
+### Cron/Mail
+1.  Uninstall and purge `anacron`, install `cronie`, add `MAILFROM=andreask@illinois.edu` to crontab
 
-*   GPUs
-    * TODO: update these instructions
-    * Drivers
-    * Access for `gpu` group
-    * Nvidia GPUs: [head-fake](https://github.com/melisgl/head-fake) for DP perf
-*   Firewall holes
-    * TODO: update these instructions
-*   Because of [this
-    bug](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=913119) and [this
-    bug](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=913138), add
-    `consoleblank=0 dm_mod.use_blk_mq=0 scsi_mod.use_blk_mq=0` to
-    `GRUB_CMDLINE_LINUX_DEFAULT` in `/etc/default/grub`
-*   Andreas: CI runner
-    * TODO: update these instructions
-*   Mail
+    On cron fail, MAILFROM will be set to root@cs.illinois.edu. UIUC doesn't
+    like that. This should be changed to lukeo@ or andreask@.
+
+1.  Mail
     *   install `exim4`
-    *   edit `/etc/exim4/update-exim4.conf.conf` changing `porter` to your new host
+    *   edit `/etc/exim4/update-exim4.conf.conf`, edit the following settings while changing `porter` to your new host:
         ```
         dc_eximconfig_configtype='satellite'
         dc_other_hostnames='porter.cs.illinois.edu'
@@ -159,7 +144,20 @@ User management
         dc_hide_mailname='true'
         ```
 
-    * Run `update-exim4.conf` and `service exim4 restart`
+    * Run `update-exim4.conf`
+    * Run `systemctl restart exim4`
+1.  Change the alias in `/etc/aliases` to `root: andreas@tiker.net, lukeo@illinois.edu`
+
+### Other stuff
+
+*   GPUs
+    * TODO: update these instructions
+    * Drivers
+    * Access for `gpu` group
+*   Firewall holes
+    * TODO: update these instructions
+*   Andreas: CI runner
+    * TODO: update these instructions
 *   install `ipmitool`.  Then `ipmi_devintf` into `/etc/modules`
 *   Installing Docker?  Stick this into `/etc/openmpi/openmpi-mca-params.conf`:
     ```
@@ -177,7 +175,7 @@ To create a user, do the following:
  1. `./passwd.sh USERNAME` to set their password (only needed if they need sudo)
  1. `./update.sh`
  1. A cron job runs on all attached machines every ten minutes that propagates the changes.
- 1. Subscribe them to the [mailing list](http://lists.tiker.net/admin/scicomp-machines).
+ 1. Subscribe them to the mailing list: `scicomp-machines@lists.cs.illinois.edu` at <https://lists.cs.illinois.edu>.
 
 ## GPU Access
 GPU access is by the group `gpu`.
