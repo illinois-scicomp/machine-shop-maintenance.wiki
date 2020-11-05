@@ -85,10 +85,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 ### lager.cs.illinois.edu
 
 -   P-Tag P10R43047
--   For now: XPACC-SERV-1 in avocent
 -   Location: ACB, Pod 21, Rack 3, RU 3-4
 -   Dell PowerEdge R720
--   15 cores of Xeon 26??v2
+-   20 cores of Xeon 2680v2
+-   128 GiB of 1866 DDR3 RAM
 -   [Dell PERC H710p mini][h710p]
 -   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/drivers)
     - Connected to 2x PowerVault MD1200
@@ -108,14 +108,15 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+-   For now: XPACC-SERV-1 in avocent
 
 ### bock.cs.illinois.edu
 
 -   P-Tag P10R43064
 -   Location: ACB, Pod 21, Rack 3, RU 5-6
--   For now: XPACC-SERV-2 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
+-   128 GiB of 1866 DDR3 RAM
 -   2x Xeon Phi (not configured)
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
@@ -134,14 +135,15 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+-   For now: XPACC-SERV-2 in avocent
 
 ### tripel.cs.illinois.edu
 
 -   P-Tag P10R43050
 -   Location: ACB, Pod 21, Rack 3, RU 7-8
--   For now: XPACC-SERV-3 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
+-   128 GiB of 1866 DDR3 RAM
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   2xNvidia GK110
@@ -160,6 +162,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+-   For now: XPACC-SERV-3 in avocent
 
 [h710p]: https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h710/docs
 
