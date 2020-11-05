@@ -91,7 +91,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PowerEdge R720
 -   15 cores of Xeon 26??v2
 -   Dell PERC H710p mini
--   [Dell PERC H810 Raid Controller](https://www.dell.com/downloads/global/products/pvaul/en/dell-perc-h810-spec-sheet.pdf)
+-   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/drivers)
     - Connected to 2x PowerVault MD1200
 -   2x 300 GB in RAID1, boils down to 300 GB OS disk
 -   Switch ports:
