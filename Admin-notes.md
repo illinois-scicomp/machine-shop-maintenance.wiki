@@ -257,6 +257,7 @@ While Debian does package Nvidia drivers, it is sometimes necessary to play "ver
 
 ### SuperMicro-based (porter, stout, koelsch)
 
+- VPN to campus
 - Use iKVM/HTML5 under Remote Control
 
 ### ASUS-based
