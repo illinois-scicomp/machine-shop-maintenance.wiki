@@ -265,6 +265,9 @@ While Debian does package Nvidia drivers, it is sometimes necessary to play "ver
 (dunkel only)
 
 <https://velenux.wordpress.com/2017/06/07/workaround-for-javaws-jnpl-error-cannot-grant-permissions-to-unsigned-jars/>
+<https://www.cyberciti.biz/datacenter/bmc-ipmi-kvm-java-applets-broken-with-java-security-update/>
+
+Use Firefox, not Chrome.
 
 There’s an emergency and you’re trying to log on that ancient KVM/iLO/iDRAC and you’re getting an error like:
 	
