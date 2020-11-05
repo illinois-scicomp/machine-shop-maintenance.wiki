@@ -181,6 +181,8 @@ User management
     ```
     Then install `srvadmin-idracadm7` via `apt`.
 
+    This installs `/opt/dell/srvadmin/bin/idracadm7`, which has helpful help screens.
+
 *   GPUs
     * Use aptitude to install `nvidia-cuda-toolkit` and `nvidia-opencl-icd`.
     * Profiling might only work after a reboot
