@@ -116,7 +116,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   For now: XPACC-SERV-2 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
--   2x Xeon Phi
+-   2x Xeon Phi (not configured)
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Switch ports:
