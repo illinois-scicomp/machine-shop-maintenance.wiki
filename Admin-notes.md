@@ -82,7 +82,7 @@ Next, reboot. If `network-manager` was installed, `/etc/resolv.conf` may be a
 relic symlink that points to something `network-manager` created. If so, that's
 safe to delete. It'll get recreated on next boot.
 
-Note, you may need to link `/etc/resolv.conf` with `ln -s /run/systemd/resolve/resolv.conf` after reboot.
+IMPORTANT: you will need to link `/etc/resolv.conf` with `ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf` after reboot.
 
 ### User Database
 
