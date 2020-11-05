@@ -255,9 +255,9 @@ While Debian does package Nvidia drivers, it is sometimes necessary to play "ver
 
 ## Remote Management
 
-### SuperMicro-based
+### SuperMicro-based (porter, stout, koelsch)
 
-Works fine using HTML5.
+- Use iKVM/HTML5 under Remote Control
 
 ### ASUS-based
 
