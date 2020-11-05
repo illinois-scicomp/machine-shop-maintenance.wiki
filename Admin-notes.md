@@ -90,12 +90,12 @@ IMPORTANT: you will need to link `/etc/resolv.conf` with `ln -s /run/systemd/res
 
 ### NFS
 
-*   (On `porter`) Edit `/etc/exports` to allow new host, run `exportfs -a`.
+*   (On `lager`) Edit `/etc/exports` to allow new host, run `exportfs -a`.
 *   `apt install nfs-common`
 *   `mkdir /shared`
 *   Add the following entries to `/etc/fstab`:
     ```
-    porter.cs.illinois.edu:/shared /shared nfs rw,sync,hard,intr 0 0
+    lager.cs.illinois.edu:/lager/shared /shared nfs rw,sync,hard,intr 0 0
     ```
 *   `mount /shared`
 
