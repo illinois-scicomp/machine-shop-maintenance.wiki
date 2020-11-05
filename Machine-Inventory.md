@@ -90,7 +90,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Location: ACB, Pod 21, Rack 3, RU 3-4
 -   Dell PowerEdge R720
 -   15 cores of Xeon 26??v2
--   Dell PERC H710p mini
+-   [Dell PERC H710p mini][h710p]
 -   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/drivers)
     - Connected to 2x PowerVault MD1200
 -   2x 300 GB in RAID1, boils down to 300 GB OS disk
@@ -118,7 +118,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   2x Xeon Phi
--   Dell PERC H710p mini
+-   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Switch ports:
     -   Main: plugged into Dell N4032F
@@ -143,7 +143,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   For now: XPACC-SERV-3 in avocent
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
--   Dell PERC H710p mini
+-   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   2xNvidia GK110
 -   Switch ports:
@@ -161,6 +161,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+
+[h710p]: https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h710/docs
 
 ## Other Rack-Mount Equipment
 
