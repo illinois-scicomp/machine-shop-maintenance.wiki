@@ -173,6 +173,14 @@ User management
 
 ### Other stuff
 
+*   Dell RAC/iDRAC configuration utility (`racadm`) ([Context](http://linux.dell.com/repo/community/openmanage/))
+
+    Add this Debian repo to `/etc/apt/sources.list`:
+    ```
+    deb https://linux.dell.com/repo/community/openmanage/950/focal focal main
+    ```
+    Then install `srvadmin-idracadm7` via `apt`.
+
 *   GPUs
     * Use aptitude to install `nvidia-cuda-toolkit` and `nvidia-opencl-icd`.
     * Profiling might only work after a reboot
