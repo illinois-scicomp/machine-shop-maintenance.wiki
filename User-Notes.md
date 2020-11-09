@@ -145,7 +145,7 @@ You\'re generally welcome to have them.
 ## Mailing List
 
 We use a [mailing
-list](http://lists.tiker.net/listinfo/scicomp-machines/) for
+list](https://lists.cs.illinois.edu/lists/info/scicomp-machines) for
 updates about the cluster. If you have an account, you should
 automatically be subscribed. There\'s an archive there, too.
 
