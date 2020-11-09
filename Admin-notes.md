@@ -148,7 +148,7 @@ User management
 ### Prometheus Monitoring
 
 1.  Install `prometheus-node-exporter`
-1.  Enter the node into `/etc/prometheus/prometheus.yml` (under `machine_shop`) on porter
+1.  Enter the node into `/etc/prometheus/prometheus.yml` (under `machine_shop`) on lager.
 1.  On a GPU machine:
     1.  Clone <https://github.com/zhebrak/nvidia_smi_exporter.git> into `/opt`.
     1.  `go build` (may require `apt install golang`)
@@ -166,7 +166,7 @@ User management
     1.  `systemctl daemon-reload`
     1.  `systemctl enable nvidia-smi-exporter`
     1.  `systemctl start nvidia-smi-exporter`
-    1.  Add `hostname:9101` to `/etc/prometheus/prometheus.yml` (under `machine_shop`) on porter.
+    1.  Add `hostname:9101` to `/etc/prometheus/prometheus.yml` (under `machine_shop`) on lager.
 
 ### Other stuff
 
