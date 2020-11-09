@@ -122,10 +122,7 @@ User management
     shadow:         ... extrausers
     ```
 1.  Update the default editor to vim: `update-alternatives --config editor`
-1.  Use `visudo` to add `extrasudo` group access to sudo.
-    ```
-    %extrasudo      ALL=(ALL:ALL) ALL
-    ```
+1.  (sudo setup is now done by `update.sh`)
 
 ### Cron/Mail
 1.  Uninstall and purge `anacron`, install `cronie`, add `MAILFROM=andreask@illinois.edu` to crontab
