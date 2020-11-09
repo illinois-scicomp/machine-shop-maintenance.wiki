@@ -90,9 +90,12 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   20 cores of Xeon 2680v2
 -   128 GiB of 1866 DDR3 RAM
 -   [Dell PERC H710p mini][h710p]
+    -   2x 300 GB in RAID1, boils down to 300 GB OS disk
 -   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/drivers)
     - Connected to 2x PowerVault MD1200
--   2x 300 GB in RAID1, boils down to 300 GB OS disk
+    - RAID50 with 11 disks per span, one span per enclosure (two spans total),
+      one hot spare per enclosure
+    - Stride unit 64k (according to Dell iDRAC)
 -   Switch ports:
     -   Main: plugged into Dell N4032F
     -   Previously used: `acbdc33/C7` (allocated, unused)
@@ -173,7 +176,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   P-Tag P10R43052
 -   P-Tag P10R43051
 -   Connected to the PERC H810 on lager
--   48 TB of disk in each (seems to enumerate as ~36 TB each host-side)
+-   48 TB of disk in each
 
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
