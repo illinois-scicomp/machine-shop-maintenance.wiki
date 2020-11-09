@@ -59,8 +59,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
 -   Switch ports:
-    -   Main: `acbdc32/E8` (unconfirmed)
-    -   Management: `acbdc32/E7` (unconfirmed)
+    -   Main: `acbdc32/E7`
+    -   Management: `acbdc32/E8`
 -   MAC Addresses
     ```
     dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
