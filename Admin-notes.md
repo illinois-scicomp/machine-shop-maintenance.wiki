@@ -124,7 +124,7 @@ User management
 1.  Update the default editor to vim: `update-alternatives --config editor`
 1.  Use `visudo` to add `extrasudo` group access to sudo.
     ```
-    %extrasudo	ALL=(ALL:ALL) ALL
+    %extrasudo      ALL=(ALL:ALL) ALL
     ```
 
 ### Cron/Mail
