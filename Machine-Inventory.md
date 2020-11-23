@@ -73,6 +73,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Location: ACB, Pod 21, Rack 3, RU 13-16
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
+-   1x Nvidia K40c
 -   Switch ports:
     -   Main: `acbdc32/E10`
     -   Management: `acbdc32/E9`
@@ -81,6 +82,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     0c:c4:7a:2b:08:40 (koelsch.cs)
     0c:c4:7a:29:b9:fa (koelsch-mgmt.cs)
     ```
+-   The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
+    pull on the O-shaped holes within the rails.
 
 ### lager.cs.illinois.edu
 
@@ -111,7 +114,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
--   For now: XPACC-SERV-1 in avocent
 
 ### bock.cs.illinois.edu
 
@@ -138,7 +140,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
--   For now: XPACC-SERV-2 in avocent
 
 ### tripel.cs.illinois.edu
 
@@ -165,7 +166,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
--   For now: XPACC-SERV-3 in avocent
 
 [h710p]: https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h710/docs
 
@@ -194,6 +194,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   LAN2: `00:e0:86:21:81:26` (`hops-2.cs.illinois.edu`)
     - Switch Port: `acbdc32/E12`
 -   Actually a [Vertiv/Avocent MPU4032DAC](https://www.vertiv.com/en-us/products-catalog/monitoring-control-and-management/ip-kvm/avocent-mpu4032dac-digital-kvm-switch/)
+-   The "SETUP" port in the manual is the one marked 10101. (Andreas has an adapter that seems to work.)
 
 [Dell KMMLED185](https://www.dell.com/en-uk/shop/dell-185in-led-kmm-dkmmled185-001-international-english-keyboard/apd/a7485906/networking) Keyboard/mouse/screen in rack
 -   P-Tag P10R43048
@@ -211,7 +212,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 
 -   i5 750 @ 2.67GHz Quad-core Nehalem
 -   16 GiB of RAM
--   1x Nvidia K40c
 
 ### grouse.cs.illinois.edu (restricted access)
 
