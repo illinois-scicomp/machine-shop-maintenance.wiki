@@ -29,9 +29,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     -   Management: `acbdc32/E3`
 -   MAC Addresses
     ```
-    enp4s0f0: 0c:c4:7a:6b:69:c2 (192.17.58.215/25)
-    enp4s0f1: 0c:c4:7a:6b:69:c3 (connected to OOB management port on Dell N4032F)
+    enp4s0f0: 0c:c4:7a:6b:69:c2 (1G, 192.17.58.215/25)
+    enp4s0f1: 0c:c4:7a:6b:69:c3 (1G, connected to OOB management port on Dell N4032F)
     Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101)
+    ens5: 80:61:5f:08:ad:30 (10G, connected to Dell N4032F)
     ```
 
 ### stout.cs.illinois.edu
@@ -46,9 +47,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     -   Management: `acbdc32/E5`
 -   MAC Addresses
     ```
-    enp4s0f0: 0c:c4:7a:6b:69:ce (192.17.58.216/25)
-    enp4s0f1: 0c:c4:7a:6b:69:cf (unused)
+    enp4s0f0: 0c:c4:7a:6b:69:ce (1G, 192.17.58.216/25)
+    enp4s0f1: 0c:c4:7a:6b:69:cf (1G, unused)
     Management MAC: 0c:c4:7a:6e:02:f7 (172.22.165.102)
+    ens1: 80:61:5f:08:ac:a1 (10G, connected to Dell N4032F)
     ```
 
 ### dunkel.cs.illinois.edu
@@ -63,8 +65,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     -   Management: `acbdc32/E8`
 -   MAC Addresses
     ```
-    dunkel.cs.illinois.edu 34:97:f6:5b:1d:d5
-    dunkel-mgmt.cs.illinois.edu 34:97:f6:5b:1d:d7
+    enp3s0f0: 34:97:f6:5b:1d:d5 (1G, 192.17.58.138/25)
+    enp3s0f1: 34:97:f6:5b:1d:d6 (1G, unused)
+    Management MAC: 34:97:f6:5b:1d:d7 (172.22.165.137/24)
+    ens1: 80:61:5f:08:ac:cb (10G, connected to Dell N4032F)
     ```
 
 ### koelsch.cs.illinois.edu
@@ -79,8 +83,10 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     -   Management: `acbdc32/E9`
 -   MAC Addresses:
     ```
-    0c:c4:7a:2b:08:40 (koelsch.cs)
-    0c:c4:7a:29:b9:fa (koelsch-mgmt.cs)
+    enp3s0f0: 0c:c4:7a:2b:08:40 (1G, 192.17.58.134/25)
+    enp3s0f1: 0c:c4:7a:2b:08:41 (1G, unused)
+    0c:c4:7a:29:b9:fa (172.22.226.67/23, koelsch-mgmt.cs)
+    ens5: 80:61:5f:08:ac:bc (10G, connected to Dell N4032F)
     ```
 -   The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
     pull on the O-shaped holes within the rails.
