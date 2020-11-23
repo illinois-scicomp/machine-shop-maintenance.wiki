@@ -91,6 +91,8 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
     pull on the O-shaped holes within the rails.
 
+    ![Stupid koelsch rack lock](koelsch-rack-lock.jpg)
+
 ### lager.cs.illinois.edu
 
 -   P-Tag P10R43047
