@@ -30,7 +30,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   MAC Addresses
     ```
     enp4s0f0: 0c:c4:7a:6b:69:c2 (1G, 192.17.58.215/25)
-    enp4s0f1: 0c:c4:7a:6b:69:c3 (1G, connected to OOB management port on Dell N4032F)
+    enp4s0f1: 0c:c4:7a:6b:69:c3 (1G, 192.168.238.1/24, connected to OOB management port on Dell N4032F)
     Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101)
     ens5: 80:61:5f:08:ad:30 (10G, connected to Dell N4032F)
     ```
@@ -194,7 +194,9 @@ pull on the O-shaped holes within the rails.
     - `f8:b1:56:42:49:9b`
 -   Upstream switch port: `acbdc33/C8`
 -   P-Tag P10R43045
--   OOB management port is connected to porter enp4s0f1: 0c:c4:7a:6b:69:c3
+-   OOB management port is connected to porter's enp4s0f1
+    -   `192.168.238.2/24`
+-   See [Dell switch commands](Dell-Switch-Commands)
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
 -   Location: ACB, Pod 21, Rack 3, RU 41
