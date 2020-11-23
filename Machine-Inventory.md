@@ -88,10 +88,11 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     0c:c4:7a:29:b9:fa (172.22.226.67/23, koelsch-mgmt.cs)
     ens5: 80:61:5f:08:ac:bc (10G, connected to Dell N4032F)
     ```
--   The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
-    pull on the O-shaped holes within the rails.
 
-    ![Stupid koelsch rack lock](koelsch-rack-lock.jpg)
+**NOTE:** The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
+pull on the O-shaped holes within the rails.
+
+![Stupid koelsch rack lock](koelsch-rack-lock.jpg)
 
 ### lager.cs.illinois.edu
 
