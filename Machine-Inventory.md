@@ -194,8 +194,8 @@ pull on the O-shaped holes within the rails.
     - `f8:b1:56:42:49:9b`
 -   Upstream switch port: `acbdc33/C8`
 -   P-Tag P10R43045
--   OOB management port is connected to porter's enp4s0f1
-    -   `192.168.238.2/24`
+-   OOB management port is connected to porter's enp4s0f1 (may also use any other directory)
+    -   `192.168.238.2/24` (`f8:b1:56:42:49:99`)
 -   See [Dell switch commands](Dell-Switch-Commands)
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
