@@ -15,14 +15,6 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 [<img alt="Front of ACB Pod 21 Rack 3" width="200" src="acb-rack-front.jpg">](acb-rack-front.jpg)
 [<img alt="Back of ACB Pod 21 Rack 3" width="200" src="acb-rack-back.jpg">](acb-rack-back.jpg)
 
-## Emergency Network Config
-
-- 192.168.222.1 lager
-- 192.168.222.2 porter
-- 192.168.222.3 stout
-- 192.168.222.4 dunkel
-- 192.168.222.5 koelsch
-
 ## High Performance Rack-Mount Machines ("Beers")
 
 ### porter.cs.illinois.edu
