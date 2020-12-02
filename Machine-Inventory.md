@@ -24,15 +24,12 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
--   Switch ports:
-    -   Main: `acbdc32/E4`
-    -   Management: `acbdc32/E3`
--   MAC Addresses
+-   Network Interfaces:
     ```
-    enp4s0f0: 0c:c4:7a:6b:69:c2 (1G, 192.17.58.215/25)
-    enp4s0f1: 0c:c4:7a:6b:69:c3 (1G, 192.168.238.1/24, connected to OOB management port on Dell N4032F)
-    Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101)
-    ens5: 80:61:5f:08:ad:30 (10G, connected to Dell N4032F)
+    Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101/24, acbdc32/E3`)
+    enp4s0f0: 0c:c4:7a:6b:69:c2 (1G, unused, acbdc32/E4)
+    enp4s0f1: 0c:c4:7a:6b:69:c3 (1G, 192.168.238.1/24, connected to OOB management port on tap.cs)
+    ens5: 80:61:5f:08:ad:30 (10G, tap.cs port Te1/0/9, 192.17.58.215/25)
     ```
 
 ### stout.cs.illinois.edu
@@ -42,15 +39,12 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
--   Switch ports:
-    -   Main: `acbdc32/E6`
-    -   Management: `acbdc32/E5`
--   MAC Addresses
+-   Network Interfaces:
     ```
-    enp4s0f0: 0c:c4:7a:6b:69:ce (1G, 192.17.58.216/25)
+    Management MAC: 0c:c4:7a:6e:02:f7 (172.22.165.102/24, acbdc32/E5)
+    enp4s0f0: 0c:c4:7a:6b:69:ce (1G, unused, acbdc32/E6)
     enp4s0f1: 0c:c4:7a:6b:69:cf (1G, unused)
-    Management MAC: 0c:c4:7a:6e:02:f7 (172.22.165.102)
-    ens1: 80:61:5f:08:ac:a1 (10G, connected to Dell N4032F)
+    ens1: 80:61:5f:08:ac:a1 (10G, tap.cs port Te1/0/11, 192.17.58.216/25)
     ```
 
 ### dunkel.cs.illinois.edu
@@ -60,15 +54,12 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
--   Switch ports:
-    -   Main: `acbdc32/E7`
-    -   Management: `acbdc32/E8`
--   MAC Addresses
+-   Network Interfaces:
     ```
-    enp3s0f0: 34:97:f6:5b:1d:d5 (1G, 192.17.58.138/25)
+    Management MAC: 34:97:f6:5b:1d:d7 (172.22.165.137/24, `acbdc32/E8`)
+    enp3s0f0: 34:97:f6:5b:1d:d5 (1G, unused, `acbdc32/E7`)
     enp3s0f1: 34:97:f6:5b:1d:d6 (1G, unused)
-    Management MAC: 34:97:f6:5b:1d:d7 (172.22.165.137/24)
-    ens1: 80:61:5f:08:ac:cb (10G, connected to Dell N4032F)
+    ens1: 80:61:5f:08:ac:cb (10G, tap.cs port Te1/0/13, 192.17.58.138/25)
     ```
 
 ### koelsch.cs.illinois.edu
@@ -78,15 +69,12 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia K40c
--   Switch ports:
-    -   Main: `acbdc32/E10`
-    -   Management: `acbdc32/E9`
--   MAC Addresses:
+-   Network Interfaces:
     ```
-    enp3s0f0: 0c:c4:7a:2b:08:40 (1G, 192.17.58.134/25)
+    Management: 0c:c4:7a:29:b9:fa (172.22.226.67/23, koelsch-mgmt.cs, `acbdc32/E9`)
+    enp3s0f0: 0c:c4:7a:2b:08:40 (1G, unused, acbdc32/E10)
     enp3s0f1: 0c:c4:7a:2b:08:41 (1G, unused)
-    0c:c4:7a:29:b9:fa (172.22.226.67/23, koelsch-mgmt.cs)
-    ens5: 80:61:5f:08:ac:bc (10G, connected to Dell N4032F)
+    ens5: 80:61:5f:08:ac:bc (10G, tap.cs port Te1/0/15, 192.17.58.145/25)
     ```
 
 **NOTE:** The rack rails on this machine *lock* when it's fully pulled out. To unlock them,
@@ -108,21 +96,17 @@ pull on the O-shaped holes within the rails.
     - RAID50 with 11 disks per span, one span per enclosure (two spans total),
       one hot spare per enclosure
     - Stride unit 64k (according to Dell iDRAC)
--   Switch ports:
-    -   Main: plugged into Dell N4032F
-    -   Previously used: `acbdc33/C7` (allocated, unused)
-    -   Management Port: `acbdc33/C6`
--   MAC Addresses
-    -   Management MAC `5c:f9:dd:fc:fc:b4`
+-   Netowrk Interfaces
+    -   Management MAC `5c:f9:dd:fc:fc:b4` at `acbdc33/C6`
     -   Other MAC Addresses
         ```
-        eno1: b8:2a:72:cf:c5:6d
+        eno1: b8:2a:72:cf:c5:6d (10G, tap.cs port Te1/0/5, 192.17.58.137/25)
         eno2: b8:2a:72:cf:c5:6f
         eno3: b8:2a:72:cf:c5:71
         eno4: b8:2a:72:cf:c5:73
         ```
-        (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+        - Previously used: `acbdc33` port `C7` (allocated, unused, previously `eno4`)
 
 ### bock.cs.illinois.edu
 
@@ -134,21 +118,17 @@ pull on the O-shaped holes within the rails.
 -   2x Xeon Phi (not configured)
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
--   Switch ports:
-    -   Main: plugged into Dell N4032F
-    -   Previously used: `acbdc33/C5` (allocated, unused)
-    -   Management: `acbdc33/C4`
--   MAC Addresses
-    -   Management MAC `5c:f9:dd:fe:70:76`
+-   Netowrk Interfaces
+    -   Management MAC `5c:f9:dd:fe:70:76` at `acbdc33` port `C4`
     -   Others
         ```
-        eno1: b8:2a:72:d6:79:60
+        eno1: b8:2a:72:d6:79:60 (10G, tap.cs port Te1/0/3, 192.17.58.144/25)
         eno2: b8:2a:72:d6:79:62
         eno3: b8:2a:72:d6:79:64
         eno4: b8:2a:72:d6:79:66
         ```
-        (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+    -   Previously used: `acbdc33/C5` (allocated, unused, previously `eno4`)
 
 ### tripel.cs.illinois.edu
 
@@ -160,21 +140,18 @@ pull on the O-shaped holes within the rails.
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   2xNvidia GK110
--   Switch ports:
-    -   Main: plugged into Dell N4032F
-    -   Previously used: `acbdc33/C3` (allocated, unused)
-    -   Management: `acbdc32/C8`
--   MAC Addresses
-    -   Management MAC `5c:f9:dd:fc:fc:8c`
+-   Network Interfaces
+    -   Management MAC `5c:f9:dd:fc:fc:8c` at `acbdc32` port `C8`
     -   Others:
         ```
-        eno1: b8:2a:72:cf:a8:37
+        eno1: b8:2a:72:cf:a8:37 (10G, tap.cs port Te1/0/7, 192.17.58.145/25)
         eno2: b8:2a:72:cf:a8:39
         eno3: b8:2a:72:cf:a8:3b
         eno4: b8:2a:72:cf:a8:3d
         ```
         (only `eno1` is currently configured for DHCP)
         - Numbers correspond to numbers on back
+    -   Previously used: `acbdc33/C3` (allocated, unused, previously `eno4`)
 
 [h710p]: https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h710/docs
 
@@ -182,20 +159,19 @@ pull on the O-shaped holes within the rails.
 
 2x [PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage"
 -   Location: ACB, Pod 21, Rack 3, RU 9-10, 11-12
--   P-Tag P10R43052
--   P-Tag P10R43051
+-   P-Tags P10R43052, P10R43051
 -   Connected to the PERC H810 on lager
 -   48 TB of disk in each
 
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
--   MAC Addresses: (likely)
-    - `f8:b1:56:42:49:9a`
-    - `f8:b1:56:42:49:9b`
--   Upstream switch port: `acbdc33/C8`
 -   P-Tag P10R43045
--   OOB management port is connected to porter's enp4s0f1 (may also use any other directory)
-    -   `192.168.238.2/24` (`f8:b1:56:42:49:99`)
+-   MAC Addresses:
+    - `f8:b1:56:42:49:9a` (tap.cs.illinois.edu)
+    - `f8:b1:56:42:49:9b`
+-   Upstream switch port: `Te1/0/1` connected to `acbdc33/C8`
+-   OOB management port (`f8:b1:56:42:49:99`) is connected to porter's enp4s0f1
+    -   `192.168.238.2/24` 
 -   See [Dell switch commands](Dell-Switch-Commands)
 
 [Dell MPU4032](https://www.dell.com/en-us/work/shop/dell-digital-kvm-switch-dmpu4032/apd/a7546775/networking) Digital KVM Switch
