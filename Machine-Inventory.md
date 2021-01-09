@@ -87,11 +87,13 @@ pull on the O-shaped holes within the rails.
 -   P-Tag P10R43047
 -   Location: ACB, Pod 21, Rack 3, RU 3-4
 -   Dell PowerEdge R720
+    - [Manual](https://dl.dell.com/topicspdf/poweredge-r720_owners-manual_en-us.pdf)
+    - [Doc index](https://www.dell.com/support/home/en-us/product-support/product/poweredge-r720/docs)
 -   20 cores of Xeon 2680v2
 -   128 GiB of 1866 DDR3 RAM
 -   [Dell PERC H710p mini][h710p]
     -   2x 300 GB in RAID1, boils down to 300 GB OS disk
--   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/drivers)
+-   [Dell PERC H810 Raid Controller](https://www.dell.com/support/home/en-us/product-support/product/poweredge-rc-h810/docs)
     - Connected to 2x PowerVault MD1200
     - RAID50 with 11 disks per span, one span per enclosure (two spans total),
       one hot spare per enclosure
