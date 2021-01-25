@@ -117,7 +117,7 @@ pull on the O-shaped holes within the rails.
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   128 GiB of 1866 DDR3 RAM
--   2x Xeon Phi (not configured)
+-   1x Nvidia Titan V
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Netowrk Interfaces
