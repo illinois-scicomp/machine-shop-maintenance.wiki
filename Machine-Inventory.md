@@ -167,6 +167,11 @@ pull on the O-shaped holes within the rails.
 -   Enclosure 0 is the bottom enclosure. Drive numbers are noted on  the right handle.
 -   The stickers on some of the drives are inaccurate. They're all SEAGATE ST4000NM0023 drives.
     (The wrong stickers are because we bought some replacements on Amazon.)
+-   The following command (run on lager) provides a survey of drive health:
+    ```
+    for i in $(seq 0 40); do echo $i ; smartctl -a /dev/bus/7 -d megaraid,$i | egrep -i 'power on|cycles|smart health|^read:|^write:'; done
+    ```
+    (Also helpful: browsing the iDRAC BMC web interface)
 
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
