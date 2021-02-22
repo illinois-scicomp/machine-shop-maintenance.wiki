@@ -165,6 +165,8 @@ pull on the O-shaped holes within the rails.
 -   Connected to the PERC H810 on lager
 -   48 TB of disk in each
 -   Enclosure 0 is the bottom enclosure. Drive numbers are noted on  the right handle.
+-   The stickers on some of the drives are inaccurate. They're all SEAGATE ST4000NM0023 drives.
+    (The wrong stickers are because we bought some replacements on Amazon.)
 
 [Dell N4032F](https://www.dell.com/support/home/en-us/product-support/product/networking-n4000-series/docs) 10 Gb switch
 -   Location: ACB, Pod 21, Rack 3, RU 33
