@@ -64,6 +64,25 @@ You won't be prevented from editing
 `$HOME/.ssh/authorized_keys`, but your changes will be
 overwritten periodically. Instead, ask Luke or Andreas to add your key.
 
+### Deciding which machines to use
+
+Since we don't have (and don't want!) a job scheduler, you can freely decide
+which machine to use, based on (for example) RAM, GPU, CPU, or personal
+preference in beers. If your workload does not depend on a specific
+configuration, you can simply find a machine that's not busy. To do this
+efficiently, you can use our monitoring infrastructure.  To use it, simply log
+in to `lager` with a port forward:
+```
+ssh -L 9090:localhost:9090 USERNAME@lager.cs.illinois.edu
+```
+Then just [click here](http://localhost:9090/classic/graph?g0.range_input=12h&g0.expr=node_load5%7Bjob%3D%22machine_shop%22%7D&g0.tab=0).
+
+Or, for a more manual process, browse to http://localhost:9090 and enter the query
+```
+node_load5{job="machine_shop"}
+```
+click on "Graph" and click the "+" icon to see more history.
+
 ## Using the Machines
 
 ### Long-running jobs
