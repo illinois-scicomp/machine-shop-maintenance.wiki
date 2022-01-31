@@ -24,6 +24,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   2x Nvidia Titan X
+-   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
     Management MAC: 0c:c4:7a:6e:02:f1 (172.22.165.101/24, acbdc32/E3`)
@@ -39,6 +40,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
 -   AMD Fiji GPU
+-   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
     Management MAC: 0c:c4:7a:6e:02:f7 (172.22.165.102/24, acbdc32/E5)
@@ -54,6 +56,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia Titan V
+-   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
     Management MAC: 34:97:f6:5b:1d:d7 (172.22.165.137/24, `acbdc32/E8`)
@@ -69,6 +72,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
 -   1x Nvidia K40c
+-   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
     Management: 0c:c4:7a:29:b9:fa (172.22.226.67/23, koelsch-mgmt.cs, `acbdc32/E9`)
