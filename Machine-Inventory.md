@@ -98,6 +98,7 @@ pull on the O-shaped holes within the rails.
     - RAID50 with 11 disks per span, one span per enclosure (two spans total),
       one hot spare per enclosure
     - Stride unit 64k (according to Dell iDRAC)
+    - DEACTIVATED
 -   Netowrk Interfaces
     -   Management MAC `5c:f9:dd:fc:fc:b4` at `acbdc33/C6`
     -   Other MAC Addresses
@@ -159,7 +160,7 @@ pull on the O-shaped holes within the rails.
 
 ## Other Rack-Mount Equipment
 
-2x [PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage"
+2x [PowerVault MD1200](https://www.dell.com/support/home/en-us/product-support/product/powervault-md1200/overview) "Direct Attached Storage" (DEACTIVATED)
 -   Location: ACB, Pod 21, Rack 3, RU 9-10, 11-12
 -   P-Tags P10R43052, P10R43051
 -   Connected to the PERC H810 on lager
