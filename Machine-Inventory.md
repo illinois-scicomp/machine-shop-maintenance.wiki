@@ -125,7 +125,7 @@ pull on the O-shaped holes within the rails.
 -   1x Nvidia Titan V
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
--   Netowrk Interfaces
+-   Network Interfaces
     -   Management MAC `5c:f9:dd:fe:70:76` at `acbdc33` port `C4`
     -   Others
         ```
