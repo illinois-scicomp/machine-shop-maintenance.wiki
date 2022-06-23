@@ -244,11 +244,9 @@ The basic steps:
 
 ## CUDA
 
-While Debian does package Nvidia drivers, it is sometimes necessary to play "version bingo". To manually install the drivers
-
- 1. Run the driver `.run` file.
- 1. Run the CUDA toolkit `.run` file like so: `PERL5LIB=. bash cuda_8.0.61_375.26_linux-run --override`
- 1. Add `/usr/local/cuda/bin` to the `$PATH` in `/etc/login.defs` and `/etc/profile`. (seems to cover bash and zsh)
+```
+apt install nvidia-cuda-toolkit
+```
 
 ## Remote Management
 
