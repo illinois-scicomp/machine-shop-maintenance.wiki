@@ -64,6 +64,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
     enp3s0f1: 34:97:f6:5b:1d:d6 (1G, unused)
     ens1: 80:61:5f:08:ac:cb (10G, tap.cs port Te1/0/13, 192.17.58.138/25)
     ```
+- hold `delete` to enter BIOS (takes a long time)
 
 ### koelsch.cs.illinois.edu
 
