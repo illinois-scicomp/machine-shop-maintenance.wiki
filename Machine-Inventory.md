@@ -39,7 +39,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Location: ACB, Pod 21 Rack 3, RU 23-26
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
--   AMD Fiji GPU
+-   1x Nvidia Titan V
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
@@ -51,11 +51,13 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 
 ### dunkel.cs.illinois.edu
 
+Dunkel is currently out of commission due to a presumed mainboard failure.
+See [this issue](https://github.com/illinois-scicomp/machine-shop-maintenance/issues/66).
+
 -   P-Tag P10R63450
 -   Location: ACB, Pod 21, Rack 3, RU 18-21
 -   [2x Broadwell-EP 12-core Xeon](https://ark.intel.com/products/91767/Intel-Xeon-Processor-E5-2650-v4-30M-Cache-2_20-GHz)
 -   256 GiB of 2133 DDR4 RAM
--   1x Nvidia Titan V
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
