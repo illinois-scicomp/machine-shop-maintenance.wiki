@@ -42,7 +42,7 @@ Host stout
   User andreask
 ```
 
-Note that you'll need to use `ssh porter`, *not* `ssh porter.cs.illinois.edu` or some such
+Note that you'll need to use `ssh stout`, *not* `ssh stout.cs.illinois.edu` or some such
 for the above to have any effect.
 
 ### Learning about SSH Keys
