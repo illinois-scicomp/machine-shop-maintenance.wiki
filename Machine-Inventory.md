@@ -42,7 +42,7 @@ See [this issue](https://github.com/illinois-scicomp/machine-shop-maintenance/is
 -   Location: ACB, Pod 21 Rack 3, RU 23-26
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
--   ~~1x Nvidia Titan V~~ (moved to porter for now, see https://github.com/illinois-scicomp/machine-shop-maintenance/issues/80)
+-   ~~1x Nvidia Titan V~~ (moved to porter for now, see [#80](https://github.com/illinois-scicomp/machine-shop-maintenance/issues/80))
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
@@ -128,7 +128,7 @@ pull on the O-shaped holes within the rails.
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   128 GiB of 1866 DDR3 RAM
--   1x Nvidia Titan V (but see #83)
+-   1x Nvidia Titan V (but see [#83](https://github.com/illinois-scicomp/machine-shop-maintenance/issues/83))
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Network Interfaces
