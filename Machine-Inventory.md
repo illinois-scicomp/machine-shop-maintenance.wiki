@@ -23,7 +23,7 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 -   Location: ACB, Pod 21, Rack 3, RU 28-31
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
--   2x Nvidia Titan X
+-   1x Nvidia Titan V
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
@@ -35,11 +35,14 @@ Here are some terrible cell phone pictures, current as of Oct 26, 2020 (click fo
 
 ### stout.cs.illinois.edu
 
+Stout is currently out of commission due to a presumed mainboard failure.
+See [this issue](https://github.com/illinois-scicomp/machine-shop-maintenance/issues/82).
+
 -   P-Tag: P10R63337
 -   Location: ACB, Pod 21 Rack 3, RU 23-26
 -   [2x Haswell-E 8-core Xeon](http://ark.intel.com/products/83356/Intel-Xeon-Processor-E5-2630-v3-20M-Cache-2_40-GHz)
 -   64 GiB of DDR4 RAM
--   1x Nvidia Titan V
+-   ~~1x Nvidia Titan V~~ (moved to porter for now, see #80)
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
@@ -74,7 +77,7 @@ See [this issue](https://github.com/illinois-scicomp/machine-shop-maintenance/is
 -   Location: ACB, Pod 21, Rack 3, RU 13-16
 -   [2x Haswell-E 10-core Xeon](https://ark.intel.com/products/81705/Intel-Xeon-Processor-E5-2650-v3-25M-Cache-2_30-GHz)
 -   256 GiB of 2133 DDR4 RAM
--   1x Nvidia K40c
+-   1x Nvidia Titan V
 -   [NORCO RPC-470 Case](https://www.newegg.com/black-norco-rpc-470/p/N82E16811219020)
 -   Network Interfaces:
     ```
@@ -125,7 +128,7 @@ pull on the O-shaped holes within the rails.
 -   Dell PowerEdge R720
 -   20 cores of Xeon 2680v2
 -   128 GiB of 1866 DDR3 RAM
--   1x Nvidia Titan V
+-   1x Nvidia Titan V (but see #83)
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
 -   Network Interfaces
@@ -149,7 +152,7 @@ pull on the O-shaped holes within the rails.
 -   128 GiB of 1866 DDR3 RAM
 -   [Dell PERC H710p mini][h710p]
 -   4x1TB in RAID5(?) -> 3TB visible to OS
--   2xNvidia GK110
+-   2xNvidia GK110/Tesla K40m
 -   Network Interfaces
     -   Management MAC `5c:f9:dd:fc:fc:8c` at `acbdc32` port `C8`
     -   Others:
