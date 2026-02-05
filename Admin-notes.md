@@ -23,9 +23,7 @@
 
 #### Partitioning
 
-* boot partition, either
-    * BIOS: 1gig ext4 for /boot
-    * EFI (newer machines): 250 MB EFI partition. (If over 250 MB, the EFI partition will fail)
+* 4G EFI partition
 * give SWAP at 2x RAM
 * Create another partition, set "use for" to "Software RAID"
 * Select "Configure Software RAID". Create a RAID1 set, add a partition (for initially degraded operation) or two.
@@ -90,12 +88,12 @@ IMPORTANT: you will need to link `/etc/resolv.conf` with `ln -s /run/systemd/res
 
 ### NFS
 
-*   (On `lager`) Edit `/etc/exports` to allow new host, run `exportfs -a`.
+*   (On `bock`) Edit `/etc/exports` to allow new host, run `exportfs -a`.
 *   `apt install nfs-common`
 *   `mkdir /shared`
 *   Add the following entries to `/etc/fstab`:
     ```
-    lager.cs.illinois.edu:/lager/shared /shared nfs rw,sync,hard,intr 0 0
+    bock.cs.illinois.edu:/shared /shared nfs rw,sync,hard,intr 0 0
     ```
 *   `mount /shared`
 
@@ -104,13 +102,12 @@ IMPORTANT: you will need to link `/etc/resolv.conf` with `ln -s /run/systemd/res
  * Configure SSH in `/etc/ssh/sshd_config`: 
   * Leave `PermitRootLogin prohibit-password` in 
   * Set `PasswordAuthentication no`
- * then restart `sshd`: `service ssh restart`
+ * then restart `sshd`: `systemctl restart ssh`
  * `/shared/config/update.sh` (This is "idempotent", i.e. safe to rerun at any time.)
 
 ### Packages
 
  * upgrade all installed packages: `apt upgrade`
- * (optional) Grab package list from other machine using `aptitude search '~i !~M' -F '%p'`
 
 ### User Management
 
@@ -120,6 +117,7 @@ User management
     passwd:         ... extrausers
     group:          ... extrausers
     shadow:         ... extrausers
+    gshadow:         ... extrausers
     ```
 1.  Update the default editor to vim: `update-alternatives --config editor`
 1.  (sudo setup is now done by `update.sh`)
