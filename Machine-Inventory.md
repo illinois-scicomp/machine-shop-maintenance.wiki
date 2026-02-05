@@ -175,27 +175,30 @@ pull on the O-shaped holes within the rails.
     - [Doc index](https://www.dell.com/support/product-details/en-us/product/poweredge-r7725/resources/manuals)
 -   P-Tag P10H04794
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
--   10G NIC Port 1: 40:5B:7F:41:01:00
--   10G NIC Port 2: 40:5B:7F:41:01:01
--   Management port 01: patch panel T13-P3-22 / switch port ACBDC32-F19
+-   Network interfaces
+    -   10G NIC Port 1: 40:5B:7F:41:01:00 (192.17.58.213)
+    -   10G NIC Port 2: 40:5B:7F:41:01:01
+    -   Management port 01: patch panel T13-P3-22 / switch port ACBDC32-F19
 
 ### ipa.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 37-38
 -   Dell PowerEdge R7725 (see above for docs)
 -   P-Tag P10H04795
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
--   10G NIC Port 1: 40:5B:7F:40:99:80
--   10G NIC Port 2: 40:5B:7F:40:99:81
--   Management port 01: patch panel T13-P3-23 / switch port ACBDC32-F18
+-   Network interfaces
+    -   10G NIC Port 1: 40:5B:7F:40:99:80 (192.17.58.222)
+    -   10G NIC Port 2: 40:5B:7F:40:99:81
+    -   Management port 01: patch panel T13-P3-23 / switch port ACBDC32-F18
 
 ### doppelbock.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 39-40
 -   Dell PowerEdge R7725 (see above for docs)
 -   P-Tag P10H04796
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
--   10G NIC Port 1: 40:5B:7F:40:A7:A0
--   10G NIC Port 2: 40:5B:7F:40:A7:A1
--   Management port 01: patch panel T13-P3-24 / switch port ACBDC32-F19 
+-   Network interfaces
+    -   10G NIC Port 1: 40:5B:7F:40:A7:A0 (192.17.58.223)
+    -   10G NIC Port 2: 40:5B:7F:40:A7:A1
+    -   Management port 01: patch panel T13-P3-24 / switch port ACBDC32-F19
 
 ## Other Rack-Mount Equipment
 
