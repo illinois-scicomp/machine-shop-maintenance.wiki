@@ -178,7 +178,7 @@ pull on the O-shaped holes within the rails.
 -   Network interfaces
     -   10G NIC Port 1: 40:5B:7F:41:01:00 (192.17.58.213)
     -   10G NIC Port 2: 40:5B:7F:41:01:01
-    -   Management port 01: patch panel T13-P3-22 / switch port ACBDC32-F19
+    -   Management port 01: patch panel T13-P3-22 / switch port ACBDC32-F19 6c:3c:8c:9a:31:17
 
 ### ipa.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 37-38
@@ -198,7 +198,7 @@ pull on the O-shaped holes within the rails.
 -   Network interfaces
     -   10G NIC Port 1: 40:5B:7F:40:A7:A0 (192.17.58.223)
     -   10G NIC Port 2: 40:5B:7F:40:A7:A1
-    -   Management port 01: patch panel T13-P3-24 / switch port ACBDC32-F19
+    -   Management port 01: patch panel T13-P3-24 / switch port ACBDC32-F19, 6c:3c:8c:9a:2f:7f
 
 ## Other Rack-Mount Equipment
 
