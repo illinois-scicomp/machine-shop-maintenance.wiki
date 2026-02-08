@@ -188,7 +188,7 @@ pull on the O-shaped holes within the rails.
 -   Network interfaces
     -   10G NIC Port 1: 40:5B:7F:40:99:80 (192.17.58.222)
     -   10G NIC Port 2: 40:5B:7F:40:99:81
-    -   Management port 01: patch panel T13-P3-23 / switch port ACBDC32-F18
+    -   Management port 01: patch panel T13-P3-23 / switch port ACBDC32-F18 6c:3c:8c:9a:37:2b
 
 ### doppelbock.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 39-40
