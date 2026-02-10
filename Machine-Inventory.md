@@ -176,9 +176,11 @@ pull on the O-shaped holes within the rails.
 -   P-Tag P10H04794
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
 -   Network interfaces
-    -   10G NIC Port 1: 40:5B:7F:41:01:00 (192.17.58.213)
+    -   10G NIC Port 1: 40:5B:7F:41:01:00 (192.17.58.213 / tap.cs port 17)
     -   10G NIC Port 2: 40:5B:7F:41:01:01
     -   Management port 01: patch panel T13-P3-22 / switch port ACBDC32-F19 6c:3c:8c:9a:31:17
+        <https://maerzen-mgmt.cs.illinois.edu> 172.22.227.39
+
 
 ### ipa.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 37-38
@@ -186,9 +188,11 @@ pull on the O-shaped holes within the rails.
 -   P-Tag P10H04795
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
 -   Network interfaces
-    -   10G NIC Port 1: 40:5B:7F:40:99:80 (192.17.58.222)
+    -   10G NIC Port 1: 40:5B:7F:40:99:80 (192.17.58.222 / tap.cs port 19)
     -   10G NIC Port 2: 40:5B:7F:40:99:81
     -   Management port 01: patch panel T13-P3-23 / switch port ACBDC32-F18 6c:3c:8c:9a:37:2b
+        <https://ipa-mgmt.cs.illinois.edu> 172.22.227.40
+
 
 ### doppelbock.cs.illinois.edu
 -   Location: ACB, Pod 21, Rack 3, RU 39-40
@@ -196,9 +200,10 @@ pull on the O-shaped holes within the rails.
 -   P-Tag P10H04796
 -   2xAMD EPYC 9335, 384 GiB RAM, Nvidia H200 NVL
 -   Network interfaces
-    -   10G NIC Port 1: 40:5B:7F:40:A7:A0 (192.17.58.223)
+    -   10G NIC Port 1: 40:5B:7F:40:A7:A0 (192.17.58.223 / tap.cs port 21)
     -   10G NIC Port 2: 40:5B:7F:40:A7:A1
     -   Management port 01: patch panel T13-P3-24 / switch port ACBDC32-F17, 6c:3c:8c:9a:2f:7f
+        <https://doppelbock-mgmt.cs.illinois.edu> 172.22.227.41
 
 ## Other Rack-Mount Equipment
 
