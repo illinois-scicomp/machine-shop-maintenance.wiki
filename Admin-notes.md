@@ -24,7 +24,6 @@
 #### Partitioning
 
 * 4G EFI partition
-* give SWAP at 2x RAM
 * Create another partition, set "use for" to "Software RAID"
 * Select "Configure Software RAID". Create a RAID1 set, add a partition (for initially degraded operation) or two.
   Note the partitions have to be exactly the same size. Click Finish. Once done, `/dev/md0' should be available to use for the root file system. Use ext4! No experiments! ;)
@@ -168,17 +167,22 @@ User management
 
 ### Other stuff
 
-*   Dell RAC/iDRAC configuration utility (`racadm`) ([Context](http://linux.dell.com/repo/community/openmanage/))
+*   Dell Machine? In order to get the iDRAC web server to work
+    (i.e. not show "Bad Request"/400/"Unknown Reason"), install `idracadm7`.
+    `update.sh` automatically adds the
+    [repository](https://linux.dell.com/repo/community/openmanage/),
+    so all that's needed is
 
-    Add this Debian repo to `/etc/apt/sources.list`:
     ```
-    deb https://linux.dell.com/repo/community/openmanage/950/focal focal main
+    apt install srvadmin-idracadm7
+    /opt/dell/srvadmin/bin/idracadm7 set idrac.webserver.ManualDNSEntry PUT_MGMT_HOSTNAME_HERE
     ```
-    Then install `srvadmin-idracadm7` via `apt`.
+
+    [Source](https://www.tyler-wright.com/blog/idrac-400-bad-request/)
 
     This installs `/opt/dell/srvadmin/bin/idracadm7`, which has helpful help screens.
 
-*   GPUs
+*   GPUs (older than Blackwell)
     * Use aptitude to install `nvidia-cuda-toolkit` and `nvidia-opencl-icd`.
     * Profiling might only work after a reboot
     * Access for `gpu` group (currently wide-open)
