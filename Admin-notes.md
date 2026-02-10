@@ -168,15 +168,16 @@ User management
 ### Other stuff
 
 *   Dell Machine? In order to get the iDRAC web server to work
-    (i.e. not show "Bad Request"/400/"Unknown Reason"), install `idracadm7`.
-    `update.sh` automatically adds the
+    (i.e. not show "Bad Request"/400/"Unknown Reason"), install the iDRAC command
+    line tool. `update.sh` automatically adds the
     [repository](https://linux.dell.com/repo/community/openmanage/),
     so all that's needed is
 
     ```
-    apt install srvadmin-idracadm7
+    apt install srvadmin-idracadm8
     /opt/dell/srvadmin/bin/idracadm7 set idrac.webserver.ManualDNSEntry PUT_MGMT_HOSTNAME_HERE
     ```
+    (Yes, the 7/8 mismatch is intentional. Thanks a lot, Dell.)
 
     [Source](https://www.tyler-wright.com/blog/idrac-400-bad-request/)
 
