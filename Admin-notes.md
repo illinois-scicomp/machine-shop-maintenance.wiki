@@ -127,20 +127,7 @@ User management
     On cron fail, MAILFROM will be set to root@cs.illinois.edu. UIUC doesn't
     like that. This should be changed to lukeo@ or andreask@.
 
-1.  Mail
-    *   install `exim4`
-    *   edit `/etc/exim4/update-exim4.conf.conf`, edit the following settings while changing `porter` to your new host:
-        ```
-        dc_eximconfig_configtype='satellite'
-        dc_other_hostnames='porter.cs.illinois.edu'
-        dc_readhost='porter.cs.illinois.edu'
-        dc_smarthost='express-smtp.cites.uiuc.edu'
-        dc_hide_mailname='true'
-        ```
-
-    * Run `update-exim4.conf`
-    * Run `systemctl restart exim4`
-1.  Change the alias in `/etc/aliases` to `root: andreas@tiker.net, lukeo@illinois.edu`
+(Exim configuration is now handled by `update.sh`.)
 
 ### Prometheus Monitoring
 
